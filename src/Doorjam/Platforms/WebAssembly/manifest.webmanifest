@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "Doorjam",
+  "display": "standalone",
+  "name": "Doorjam",
+  "short_name": "Doorjam",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}

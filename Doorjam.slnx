@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/Doorjam.Core/Doorjam.Core.csproj" />
+  <Project Path="src/Doorjam/Doorjam.csproj" />
+  <Project Path="tests/Doorjam.Core.Tests/Doorjam.Core.Tests.csproj" />
+</Solution>
